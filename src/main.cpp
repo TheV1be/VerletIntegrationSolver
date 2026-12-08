@@ -49,7 +49,7 @@ int main() {
 
   // Attraction field configuration
   constexpr float FIELD_RADIUS = 500.f;
-  constexpr float FIELD_FORCE = 10000.f;
+  constexpr float FIELD_FORCE = 5000.f;
   int field_sign = 1;
 
   bool color_by_speed = false;
@@ -101,6 +101,10 @@ int main() {
         }
         if (event.key.code == sf::Keyboard::D) {
           sf::Vector2f gravity{GRAVITY, 0.f};
+          solver.setGravity(gravity);
+        }
+        if (event.key.code == sf::Keyboard::G) {
+          sf::Vector2f gravity{0.f, 0.f};
           solver.setGravity(gravity);
         }
         if (event.key.code == sf::Keyboard::I) {
