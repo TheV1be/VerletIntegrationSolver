@@ -16,8 +16,9 @@ Requires: g++, cmake, make, SFML 2.6 (dev package)
 - M/N: add/remove streams
 - Left click: spawn
 - Right click: attract/repulse
-- I: change attraction/repulsion of Right click
 - WASD: change gravity
+- G: deactivate gravity
+- I: change attraction/repulsion of Right click
 - C: toggle color by speed
 - B: toggle circular bounds
 - 1: spawn rope at mouse
